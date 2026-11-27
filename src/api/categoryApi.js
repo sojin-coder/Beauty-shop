@@ -1,6 +1,6 @@
 // src/api/categoryApi.js
-const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
-
+// const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
+const API_URL = "https://beauty-shop.rf.gd/my_skincare_api";
 export const getCategories = async () => {
   try {
     const response = await fetch(`${API_URL}/get_categories.php`);

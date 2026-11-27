@@ -1,6 +1,6 @@
 // src/Admin/api/settingApi.js
-
-const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
+const API_URL = "https://beauty-shop.rf.gd/my_skincare_api";
+// const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
 
 export const getSettings = async () => {
   try {

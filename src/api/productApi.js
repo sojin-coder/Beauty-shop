@@ -1,7 +1,8 @@
 // src/api/productApi.js
 
 const DASHBOARD_URL = "http://beauty-shop.rf.gd";
-const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
+const API_URL = "https://beauty-shop.rf.gd/my_skincare_api";
+// const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
 
 export const getProducts = async () => {
   try {

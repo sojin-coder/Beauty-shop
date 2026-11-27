@@ -1,6 +1,7 @@
 // src/api/bannerApi.js
 
-const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
+const API_URL = "https://beauty-shop.rf.gd/my_skincare_api";
+// const API_URL = "http://beauty-shop.rf.gd/my_skincare_api";
 
 /**
  * ទាញយក Banners
