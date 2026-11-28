@@ -17,13 +17,13 @@ export default function UserWishlist() {
 
       try {
         const res = await fetch(
-          `http://localhost/my_skincare/Web_skincare/my_skincare_api/get_wishlist.php?user_id=${user.id}`,
+          `http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/get_wishlist.php?user_id=${user.id}`,
         );
         const data = await res.json();
 
         if (Array.isArray(data)) {
           setItems(data);
-          // 👈 ប្រាប់ Header ឱ្យ Update លេខនៅលើ Icon
+          
           window.dispatchEvent(new Event("wishlistUpdated"));
         } else {
           setItems([]);
@@ -45,7 +45,7 @@ export default function UserWishlist() {
         formData.append("user_id", user.id);
 
         await fetch(
-          "http://localhost/my_skincare/Web_skincare/my_skincare_api/remove_wishlist.php",
+          "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/remove_wishlist.php",
           {
             method: "POST",
             body: formData,

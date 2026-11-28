@@ -12,7 +12,7 @@ const ProductDetail = ({ product, isOpen, onClose, onAddToCart }) => {
         setLoadingReviews(true);
         try {
           const res = await fetch(
-            `http://localhost/my_skincare/Web_skincare/my_skincare_api/get_product_reviews.php?product_id=${product.id}`,
+            `http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/get_product_reviews.php?product_id=${product.id}`,
           );
           const data = await res.json();
           if (Array.isArray(data)) {

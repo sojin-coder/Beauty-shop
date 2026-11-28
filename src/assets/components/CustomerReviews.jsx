@@ -7,9 +7,7 @@ const CustomerReviews = () => {
   useEffect(() => {
     const fetchReviews = async () => {
       try {
-        const res = await fetch(
-          "http://localhost/my_skincare/Web_skincare/my_skincare_api/get_reviews.php",
-        );
+        const res = await fetch("http://beauty-shop.rf.gd/get_reviews.php");
         const data = await res.json();
         if (Array.isArray(data)) setReviews(data);
       } catch (error) {

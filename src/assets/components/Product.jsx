@@ -29,8 +29,8 @@ function Product() {
       setLoading(true);
       try {
         const url = category
-          ? `http://localhost/my_skincare/Web_skincare/my_skincare_api/get_products_by_category.php?category=${category}`
-          : `http://localhost/my_skincare/Web_skincare/my_skincare_api/get_products_by_category.php`;
+          ? `http://beauty-shop.rf.gd/my_skincare_api/get_products_by_category.php?category=${category}`
+          : `http://beauty-shop.rf.gd/my_skincare_api/get_products_by_category.php`;
 
         const res = await fetch(url);
         const data = await res.json();

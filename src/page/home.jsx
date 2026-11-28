@@ -78,7 +78,7 @@ const Home = () => {
       }
       try {
         const res = await fetch(
-          `http://localhost/my_skincare/Web_skincare/my_skincare_api/get_wishlist_ids.php?user_id=${user.id}`,
+          `http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/get_wishlist_ids.php?user_id=${user.id}`,
         );
         const data = await res.json();
         if (Array.isArray(data)) {
@@ -116,7 +116,7 @@ const Home = () => {
       formData.append("product_id", productId);
       formData.append("user_id", user.id);
       const res = await fetch(
-        "http://localhost/my_skincare/Web_skincare/my_skincare_api/add_wishlist.php",
+        "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/add_wishlist.php",
         { method: "POST", body: formData },
       );
       const data = await res.json();

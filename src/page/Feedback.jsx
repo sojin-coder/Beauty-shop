@@ -22,7 +22,7 @@ const Feedback = () => {
 
     try {
       const res = await fetch(
-        "http://localhost/my_skincare/Web_skincare/my_skincare_api/add_review.php",
+        "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/add_review.php",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

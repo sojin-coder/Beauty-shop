@@ -37,7 +37,7 @@ const Header = () => {
 
   const [dynamicSubmenus, setDynamicSubmenus] = useState([]);
 
-  const API_URL = "http://localhost/my_skincare/Web_skincare/my_skincare_api";
+  const API_URL = "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api";
   const BASE_URL = "http://localhost";
 
   const [settings, setSettings] = useState({

@@ -15,7 +15,7 @@ export default function Register() {
 
 
     fetch(
-      "http://localhost/my_skincare/Web_skincare/my_skincare_api/register.php",
+      "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/register.php",
       {
         method: "POST",
         headers: {

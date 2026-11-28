@@ -34,7 +34,7 @@ const Invoice = () => {
   const handleMockPaymentSuccess = async () => {
     try {
       const res = await fetch(
-        "http://localhost/my_skincare/Web_skincare/my_skincare_api/update_payment.php",
+        "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/update_payment.php",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

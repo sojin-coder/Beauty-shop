@@ -14,7 +14,7 @@ export default function UserLogin() {
     setIsLoading(true);
 
     fetch(
-      "http://localhost/my_skincare/Web_skincare/my_skincare_api/user_login.php",
+      "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/user_login.php",
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },

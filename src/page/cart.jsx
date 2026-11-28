@@ -31,7 +31,7 @@ const Cart = () => {
       try {
        
         const res = await fetch(
-          "http://localhost/my_skincare/Web_skincare/my_skincare_api/get_active_promotions.php",
+          "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/get_active_promotions.php",
         );
         const data = await res.json();
         if (Array.isArray(data)) setPromotions(data);
@@ -132,7 +132,7 @@ const Cart = () => {
 
     try {
       const res = await fetch(
-        "http://localhost/my_skincare/Web_skincare/my_skincare_api/checkout.php",
+        "http://beauty-shop.rf.gd/Web_skincare/my_skincare_api/checkout.php",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
